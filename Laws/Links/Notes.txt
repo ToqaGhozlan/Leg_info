@@ -1,0 +1,9 @@
+1- We check the uniqueness of Laws(by Links)   
+-----> They are Unique
+-----> "title": "جدول رقم 7 لسنة 2019 \(جدول الإيرادات العامة للسنوات 2017 - 2021 ملحق بقانون الموازنة العامة للسنة المالية 2019 لسنة 2019\)",
+
+2- We check whether there are laws are duplicated by (same_name + وتعديلاته)   
+----> 2 Laws
+----> ['قانون رقم 9 لسنة 1962 (قانون تصديق الامتياز الممنوح لشركة الدباغة الاردنية المساهمة المحدودة لسنة 1962)', 'قانون رقم 9 لسنة 1937 (قانون تسوية الاراضي لسنة 1937)']
+
+3- Repeated Legs by (Leg_num + Year) or repeated name with different Meta ----> will checked later

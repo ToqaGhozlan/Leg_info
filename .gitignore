@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# virtual environment
+leg/
+venv/
+.env/
+
+# large/generated files (IMPORTANT)
+*.json
+
+# OS
+.DS_Store

@@ -1,0 +1,5 @@
+
+
+"Base_Name": "Not_Found"  ---> 26 
+"Base_Name": "" with missed Base Name  ---> 21
+"Base_Leg": "", no pattern applied, no BaseLeg in 1st Art ----> 327
